@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mack Moçambique | GTA Vice + Estilo GTA 6</title>
+<link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+<!-- TELA DE LOADING -->
+<div id="loading">
+  <div class="loader"></div>
+  <p>Carregando Mack GTA Vice + Estilo GTA 6...</p>
+</div>
+
+<!-- VÍDEO DE FUNDO (livre para uso) -->
+<video autoplay muted loop id="bgVideo">
+  <source src="https://cdn.pixabay.com/vimeo/686471484/City-Neon-Background-49617.mp4?width=1280&hash=35444c5c8ce854a8319088d1ea91fd34c3d0b5fe" type="video/mp4">
+  Seu navegador não suporta vídeo.
+</video>
+
+<!-- SOM DE FUNDO -->
+<audio id="musicaFundo" autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4d3d33ef8d.mp3?filename=chill-vibes-ambient-111121.mp3" type="audio/mpeg">
+</audio>
+
+<div class="controle-musica">
+  <button onclick="toggleMusica()">⏯️ Pausar/Play Música</button>
+</div>
+
+<header>
+  <div class="logo">🇲🇿 MACK MOÇAMBIQUE</div>
+  <div class="titulo">GTA VICE CITY + ESTILO GTA 6 🎮</div>
+</header>
+
+<nav>
+  <a href="#inicio">🏠 Início</a>
+  <a href="#fivem">⬇️ FiveM</a>
+  <a href="#dicas">💰 Dinheiro</a>
+  <div class="menu">
+    <button class="menu-btn">⋮</button>
+    <div class="menu-content">
+      <a href="#historia">📚 História</a>
+    </div>
+  </div>
+</nav>
+
+<section id="inicio">
+<h2>🔥 Bem-vindo ao estilo GTA Vice + GTA 6</h2>
+<img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=800" class="imagem">
+<p>Aprenda GTA Online, FiveM, GTA RP com estilo profissional 💎</p>
+</section>
+
+<section id="fivem">
+<h2>⬇️ Baixar FiveM</h2>
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800" class="imagem">
+<p>FiveM permite jogar GTA RP com milhares de jogadores 🌍</p>
+<button onclick="window.open('https://fivem.net')">🔥 DOWNLOAD FiveM</button>
+</section>
+
+<section id="dicas">
+<h2>💰 Ganhar dinheiro rápido</h2>
+<img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800" class="imagem">
+<ul>
+<li>✔ Fazer missões</li>
+<li>✔ Comprar carros</li>
+<li>✔ Comprar negócios</li>
+<li>✔ Jogar RP</li>
+<li>✔ Entrar servidores bons</li>
+</ul>
+</section>
+
+<section id="historia">
+<h2>📚 O Pequeno Príncipe</h2>
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800" class="imagem">
+<p>
+O Pequeno Príncipe é um jovem que viaja entre planetas 🌍.  
+Ele aprende sobre amizade, amor e a vida ❤️.
+</p>
+</section>
+
+<footer>
+⭐ GTA Vice + Estilo GTA 6 Site by Mack Moçambique 🇲🇿
+</footer>
+
+<script>
+function toggleMusica() {
+  const musica = document.getElementById("musicaFundo");
+  if (musica.paused) { musica.play(); } 
+  else { musica.pause(); }
+  musica.volume = 0.05;
+}
+window.onload = () => {
+  const musica = document.getElementById("musicaFundo");
+  musica.volume = 0.05;
+  setTimeout(() => { document.getElementById("loading").style.display = "none"; }, 2000);
+};
+</script>
+
+</body>
+</html>
